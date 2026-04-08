@@ -1,0 +1,53 @@
+# Default ignored files
+/shelf/
+/.idea/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# IDEA 配置文件
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/jarRepositories.xml
+.idea/encodings.xml
+.idea/compiler.xml
+*.iml
+
+# 日志文件
+logs/
+*.log
+api-premium-gateway.log
+
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境配置文件
+.env
+.env.local
+.env.*.local

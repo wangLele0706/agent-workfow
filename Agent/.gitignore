@@ -1,0 +1,89 @@
+# Default ignored files
+/shelf/
+/.idea/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# IDEA 配置文件
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/jarRepositories.xml
+.idea/encodings.xml
+.idea/compiler.xml
+*.iml
+
+# 日志文件
+logs/
+*.log
+agent.log
+
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境配置文件
+.env
+.env.local
+.env.*.local
+
+# 测试报告
+test-results/
+surefire-reports/
+
+# 构建输出
+build/
+out/
+
+# 临时文件
+tmp/
+temp/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE 相关
+.project
+.classpath
+.settings/
+
+# 代码格式化文件
+eclipse-formatter.xml
+
+# 敏感文件
+*.key
+*.pem
+*.pfx
+*.p12
+
+# 其他
+*.bak
+*.tmp
+*.old
